@@ -1,0 +1,6 @@
+{
+  "name": "Ambulance Fare Calculator",
+  "description": "Calculate estimated ambulance fares based on vehicle type, pickup and dropoff locations, travel distance, and medical service needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
